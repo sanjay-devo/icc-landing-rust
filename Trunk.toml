@@ -1,4 +1,4 @@
 [build]
 target = "index.html"
 dist = "dist"
-public-url = "/icc-landing-rust/"
+public_url = "/icc-landing-rust/"
