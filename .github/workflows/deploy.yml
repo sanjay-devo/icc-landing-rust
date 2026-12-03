@@ -30,8 +30,7 @@ jobs:
         uses: Swatinem/rust-cache@v2
 
       - name: Install Trunk
-        uses: cargo-bins/cargo-binstall@main
-      - run: cargo binstall trunk --no-confirm
+        run: cargo install trunk --locked
 
       - name: Build WebAssembly site
         run: trunk build --release
