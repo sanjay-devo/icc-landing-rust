@@ -6,7 +6,7 @@ fn App() -> impl IntoView {
         <header class="site-header">
             <div class="container nav-wrap">
                 <a class="brand" href="#" aria-label="India Cyber Cafe home">
-                    <span class="brand-mark"><span>i</span><b>c</b></span>
+                    <span class="brand-mark"><span>"i"</span><b>"c"</b></span>
                     <span class="brand-name">"india cyber cafe"<small>"DIGITAL SERVICES"</small></span>
                 </a>
                 <nav class="desktop-nav" aria-label="Main navigation">
@@ -30,7 +30,7 @@ fn App() -> impl IntoView {
                             <a class="button button-primary" href="https://indiacybercafe.com/">"Explore services" <span>"↗"</span></a>
                             <a class="text-link" href="#about">"Get to know us" <span>"→"</span></a>
                         </div>
-                        <div class="hero-note"><span class="note-check">✓</span>"Simple process" <i></i> "Helpful support" <i></i> "Digital convenience"</div>
+                        <div class="hero-note"><span class="note-check">"✓"</span>"Simple process" <i></i> "Helpful support" <i></i> "Digital convenience"</div>
                     </div>
                     <div class="hero-art" aria-label="Illustration of digital services dashboard">
                         <div class="art-glow"></div>
@@ -61,12 +61,12 @@ fn App() -> impl IntoView {
                         <p>"The everyday tasks that matter, brought together with clear guidance and a simpler experience."</p>
                     </div>
                     <div class="service-grid">
-                        <article class="service-card"><div class="service-icon icon-orange">"01"</div><div class="service-meta">"APPLICATIONS"</div><h3>"Online forms & applications"</h3><p>"Get help navigating online forms, registrations and application processes."</p><a href="https://indiacybercafe.com/" aria-label="Explore online application services">"Explore service" <span>→</span></a></article>
+                        <article class="service-card"><div class="service-icon icon-orange">"01"</div><div class="service-meta">"APPLICATIONS"</div><h3>"Online forms & applications"</h3><p>"Get help navigating online forms, registrations and application processes."</p><a href="https://indiacybercafe.com/" aria-label="Explore online application services">"Explore service" <span>"→"</span></a></article>
                         <article class="service-card"><div class="service-icon icon-blue">"02"</div><div class="service-meta">"DOCUMENTS"</div><h3>"Document assistance"</h3><p>"Practical support for document preparation, PDF tasks and digital files."</p><a href="https://indiacybercafe.com/" aria-label="Explore document services">"Explore service" <span>→</span></a></article>
                         <article class="service-card"><div class="service-icon icon-green">"03"</div><div class="service-meta">"PRINT & SCAN"</div><h3>"Printing & scanning"</h3><p>"Get your important paperwork ready with convenient print and scan services."</p><a href="https://indiacybercafe.com/" aria-label="Explore printing services">"Explore service" <span>→</span></a></article>
                         <article class="service-card"><div class="service-icon icon-purple">"04"</div><div class="service-meta">"DIGITAL TOOLS"</div><h3>"Useful online tools"</h3><p>"Make common digital tasks easier with handy tools and guided workflows."</p><a href="https://indiacybercafe.com/" aria-label="Explore digital tools">"Explore service" <span>→</span></a></article>
                         <article class="service-card"><div class="service-icon icon-yellow">"05"</div><div class="service-meta">"ID SERVICES"</div><h3>"Identity-related services"</h3><p>"Find assistance for eligible identity-document application and update processes."</p><a href="https://indiacybercafe.com/" aria-label="Explore identity services">"Explore service" <span>→</span></a></article>
-                        <article class="service-card service-feature"><div class="service-icon icon-dark">"06"</div><div class="service-meta">"PERSONAL SUPPORT"</div><h3>"A little help goes a long way"</h3><p>"Not sure where to start? Explore the platform and find the right next step."</p><a href="https://indiacybercafe.com/">"Visit India Cyber Cafe" <span>↗</span></a></article>
+                        <article class="service-card service-feature"><div class="service-icon icon-dark">"06"</div><div class="service-meta">"PERSONAL SUPPORT"</div><h3>"A little help goes a long way"</h3><p>"Not sure where to start? Explore the platform and find the right next step."</p><a href="https://indiacybercafe.com/">"Visit India Cyber Cafe" <span>"↗"</span></a></article>
                     </div>
                 </div>
             </section>
@@ -84,7 +84,7 @@ fn App() -> impl IntoView {
                     </div>
                     <div class="about-copy">
                         <div class="eyebrow"><span class="eyebrow-dot"></span>"WHY INDIA CYBER CAFE"</div>
-                        <h2>"Digital made <em>"human."</em></h2>
+                        <h2>"Digital made "<em>"human."</em></h2>
                         <p>"The online world can be complicated. We believe getting everyday digital work done should feel clear, approachable and convenient."</p>
                         <div class="value-list">
                             <div class="value-item"><span class="value-number">"01"</span><div><b>"Clarity at every step"</b><p>"Straightforward information helps you understand what to do next."</p></div></div>
